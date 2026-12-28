@@ -1,6 +1,6 @@
 # Linxira HWD Detector
 
-Full CHWD 1.23.0 port: hardware detection and driver configuration tool for Linxira OS.
+Full CHWD 1.23.0 port: hardware detection and driver configuration tool for Linxira.
 
 Two binaries are shipped (same code, different entry contracts):
 
